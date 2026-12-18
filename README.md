@@ -43,7 +43,7 @@ Most tools only read data or add new things to a project. The ones below change,
 
 ### Publish (changes who can see a project)
 
-- **publish_project**: publishes the open project to Takeoff's public catalogue, where any Takeoff user can view and copy it, with its name, description, licence and author. It publishes the project as it is in memory, including unsaved changes and simulation results. Asks for confirmation first. Unpublishing is done in the Takeoff web app.
+- **publish_project**: publishes the open project to Takeoff's public catalogue, where any Takeoff user can view and copy it, with its name, description, licence and author. It publishes the project as it is in memory, including unsaved changes and simulation results. Asks for confirmation first. To take a published project down, the user contacts support@takeoff-technologies.com.
 
 ### Send data
 
