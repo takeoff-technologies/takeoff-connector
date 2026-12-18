@@ -1,0 +1,14 @@
+{
+  "name": "takeoff-technologies",
+  "version": "1.0.0",
+  "description": "Your AI designs. Takeoff does the physics. Design, simulate and optimise hydrofoils, boats, drones and sails in Takeoff from Claude.",
+  "author": {
+    "name": "Takeoff Technologies S.L.",
+    "email": "support@takeoff-technologies.com",
+    "url": "https://takeoff-technologies.com"
+  },
+  "homepage": "https://takeoff-technologies.com/vortex-mcp/",
+  "repository": "https://github.com/takeoff-technologies/takeoff-connector",
+  "license": "MIT",
+  "keywords": ["engineering", "hydrofoil", "naval-architecture", "aerodynamics", "simulation", "cad"]
+}

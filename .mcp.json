@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "takeoff": {
+      "type": "http",
+      "url": "https://mcp.takeoff-technologies.com/mcp"
+    }
+  }
+}
